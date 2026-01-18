@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img width="150" src="C:\Users\princ\Downloads\01.jpeg" alt="01">
+            <h1>Prince Sisodiya</h1>
+            <p><i><b>First Year College Student | B.Tech Computer Science (AIML)</b></i></p>
+            <hr>
+        </header>
+
+        <section class="section">
+            <h1>About Me</h1>
+            <p><i>Hello! I'm<b> Prince Sisodiya</b>, an 18-year-old college student with a motivated and dedicated individual with a strong passion for learning and growth. "As a proactive first-year college student, I am committed to pursuing a career as a Software Engineer." To become an engineer, I can start learning different programming languages such as Python, C, HTML, CSS, and Java.</i></p>
+        </section>
+
+        <section class="section">
+            <h1>Hobbies</h1>
+            <p><i>• <b>Gaming</b> - I love gaming, which helps me relax and refresh my mind. I have experience playing popular games such as GTA 5, BGMI, and Resident Evil 3.</i></p>
+            <p><i>• <b>Drawing</b> - I love drawing and enjoy being creative. I like practicing regularly to improve my skills. Drawing helps me express my ideas and feelings.</i></p>
+        </section>
+
+        <section class="section">
+            <h1>Education</h1>
+            <h2>Current</h2>
+            <p><i>• B.Tech Computer Science (AIML - MICROSOFT)</i></p>
+            <p><i>• Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore 2025–Present</i></p>
+        </section>
+
+        <section class="section">
+            <h1>Previous Schooling</h1>
+            <p><strong>High Schooling</strong> - Little Angels Public H.S School, 2025</p>
+            <p>10th Grade - 87.4%</p>
+            <p>12th Grade - 78%</p>
+        </section>
+
+        <section class="section">
+            <h1>Relevant Coursework</h1>
+            <p><i>• Introduction to Programming</i></p>
+            <p><i>• Basic Computer Knowledge</i></p>
+            <p><i>• Discrete Mathematics</i></p>
+            <p><i>• Communication Skills</i></p>
+        </section>
+
+        <section class="section">
+            <h1>Skills</h1>
+            <p>• HTML, CSS (Basics)</p>
+            <p>• Python (Basics)</p>
+            <p>• C Language (Basics)</p>
+            <p>• Git & GitHub</p>
+        </section>
+
+        <section class="section">
+            <h1>Soft Skills</h1>
+            <p>• Teamwork</p>
+            <p>• Creativity</p>
+            <p>• Leadership</p>
+            <p>• Emotional Intelligence</p>
+        </section>
+
+        <section class="section" id="gallery">
+            <h1>Gallery</h1>
+            <div class="Gallery">
+                <img width="200" height="200" src="C:\Users\princ\OneDrive\Documents\Pictures\03.jpg" alt="03">
+                <img width="200" height="200" src="C:\Users\princ\OneDrive\Documents\Pictures\02.jpg" alt="02">
+                <img width="200" height="200" src="C:\Users\princ\OneDrive\Documents\Pictures\01.jpg" alt="01">
+            </div>
+        </section>
+
+        <section class="section">
+            <h1>Contact</h1>
+            <p><strong>Contact Details</strong></p>
+            <p><i><b>Email</b> - princesisodiya571@gmail.com</i></p>
+            <p><i><b>Phone</b> - +91 8305265468</i></p>
+            <p><i><b>LinkedIn</b> - linkedin.com/in/princesisodiya</i></p>
+            <p><i><b>Address</b> - 59, Shree Krishna Kunj, Karol Bagh Grand, Indore, Madhya Pradesh, India</i></p>
+        </section>
+
+        <section class="section">
+            <h1>Contact Form</h1>
+            <div class="contact-form">
+                <form action="#" method="post">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Practical All-in-One</title>
+    <h1>HTML ALL PROGRAM</h1>
+</head>
+
+
+<!-- 1. Image with height 300, width 300 and ALT -->
+<h2>1. <B>Image web page</B></h2>
+<img src="C:\Users\princ\OneDrive\Documents\Pictures\06.jpg" alt="06" width="250" height="250">
+
+<hr>
+
+<!-- 2. Bulleted List -->
+<h2>2. <b>Friends List</b></h2>
+<ul type="circle">
+    <li>Alok</li>
+    <li>yash</li>
+    <li>Ayush</li>
+    <li>Abhishek</li>
+</ul>
+
+<hr>
+
+<!-- 3. Table of Marks -->
+<h2>3. <b>Marks Table</b></h2>
+<table border="1">
+    <tr>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+    <tr>
+        <td>ICSC</td>
+        <td>85</td>
+    </tr>
+    <tr>
+        <td>Python</td>
+        <td>78</td>
+    </tr>
+    <tr>
+        <td>Maths</td>
+        <td>82</td>
+    </tr>
+</table>
+
+<hr>
+
+<!-- 4. Form with Prompt Input -->
+<h2>4. <b>Form Using Prompt</b></h2>
+<form>
+    First Name:
+    <input type="text" id="fname" readonly><br><br>
+
+    Last Name:
+    <input type="text" id="lname" readonly><br><br>
+
+    <input type="button" value="Enter Name" onclick="getName()">
+</form>
+
+<script>
+function getName()
+{
+    document.getElementById("fname").value = prompt("Enter First Name");
+    document.getElementById("lname").value = prompt("Enter Last Name");
+}
+</script>
+
+<hr>
+
+<!-- 5. Center Button with Mouse Event -->
+<h2>5. <b>Button with Mouse Event<b></h2>
+<center>
+<button onmouseover="window.status='Mouse Over Button'"
+        onmouseout="window.status='Mouse Out Button'">
+    Click Me
+</button>
+</center>
+
+<hr>
+
+<!-- 6. Login Page -->
+<h2>6. <b>Username and Password</b></h2>
+<form>
+    Username:
+    <input type="text" id="user"><br><br>
+
+    Password:
+    <input type="password" id="pass"><br><br>
+
+    <input type="button" value="Login" onclick="check()">
+</form>
+
+<script>
+function check()
+{
+    var p = document.getElementById("pass").value;
+    if(p == "admin")
+    {
+        alert("Login Successful");
+    }
+    else
+    {
+        alert("Wrong Password");
+    }
+}
+</script>
+
+</body>
+</html>
